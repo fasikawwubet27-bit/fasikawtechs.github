@@ -4,44 +4,37 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FASIKAW TECH - Live Classroom</title>
-
 <style>
 * {
   box-sizing: border-box;
 }
-
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   background: #101827;
   color: white;
 }
-
 header {
   background: #172554;
   padding: 18px;
   text-align: center;
 }
-
 .container {
   max-width: 1450px;
   margin: 20px auto;
   padding: 15px;
 }
-
 .card {
   background: #1e293b;
   padding: 20px;
   border-radius: 14px;
 }
-
 .controls {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
   margin-bottom: 15px;
 }
-
 input, select {
   width: 100%;
   padding: 13px;
@@ -51,7 +44,6 @@ input, select {
   color: white;
   font-size: 15px;
 }
-
 button {
   padding: 13px 20px;
   background: #2563eb;
@@ -65,7 +57,6 @@ button {
 button:hover {
   background: #1d4ed8;
 }
-
 .leave {
   background: #dc2626;
 }
@@ -187,19 +178,12 @@ button:hover {
     <h3>Live Video – Teacher & Students</h3>
 
     <div id="meeting"></div>
-
   </div>
-
   <!-- SUBJECT BOOKS -->
-
   <div class="panel">
-
     <h3>Learning Books – Grade 9</h3>
-
     <label>Select Subject</label>
-
     <select id="subject" onchange="changeBook()">
-
       <option value="mathematics">Mathematics</option>
       <option value="english">English</option>
       <option value="physics">Physics</option>
@@ -220,11 +204,11 @@ button:hover {
 <option value="oop_ch3">Java OOP Chapter 3</option>
 <option value="lab_ex1">Lab Exercise 1</option>
 <optgroup label="Java OOP (University Course)">
-    <option value="https://google.com">Java OOP - Chapter 1: Intro to OOP</option>
-    <option value="https://google.com">Java OOP - Chapter 2: Objects &amp; Classes</option>
-    <option value="https://google.com">Java OOP - Chapter 3: Inheritance</option>
-    <option value="https://google.com">Java OOP - Chapter 5: Packages</option>
-    <option value="https://google.com">Java OOP - Chapter 6: Collections</option>
+    <option value="oop_new_ch1">Java OOP - Chapter 1: Intro to OOP</option>
+    <option value="oop_new_ch2">Java OOP - Chapter 2: Objects &amp; Classes</option>
+    <option value="oop_new_ch3">Java OOP - Chapter 3: Inheritance</option>
+    <option value="oop_new_ch5">Java OOP - Chapter 5: Packages</option>
+    <option value="oop_new_ch6">Java OOP - Chapter 6: Collections</option>
 </optgroup>
 
     </select>
@@ -236,13 +220,10 @@ button:hover {
     </iframe>
 
   </div>
-
 </div>
 </div>
 </div>
-
 <script>
-
 let api = null;
 
 function joinClass() {
@@ -379,6 +360,12 @@ function changeBook() {
     oop_ch2_part2: { type: "slides", id: "15ohvI4gfrg7Zdb-O87Jto_SRKRSJNkPR" },
     oop_ch3: { type: "file", id: "1PUzGiNDHsfGD7UeYyL2ugnv0D3OemJPQ" },
     lab_ex1: { type: "file", id: "1IWJ15v71boD-A7qN92-P4TVo_yQWZEqU" }
+      lab_ex1: { type: "file", id: "1IMI15v71bcO-A7qN92-P4TVo_yQWZEQu" },
+  oop_new_ch1: { type: "file", id: "1RkEwVbCuLNpsL-bhSn3vqzcKJ0TE77pi" },
+  oop_new_ch2: { type: "file", id: "1CjfjhYuFuo4lUyKXSSBg0o0UCNR4rH6y" },
+  oop_new_ch3: { type: "file", id: "1CJ_4-JQNsTGe-4ePFmwPC7zWhZOwSJ2I" },
+  oop_new_ch5: { type: "file", id: "1nRaKQTLUhmTPuxlXUmt1mMNkfSQuVH0v" },
+  oop_new_ch6: { type: "file", id: "1cHSPPfoNRiqm_cxd2Xo3kXD7qkkVAyyZ" }
   };
 
   const item = bookMap[subject];
