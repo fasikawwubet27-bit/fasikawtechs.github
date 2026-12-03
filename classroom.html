@@ -217,6 +217,11 @@ button:hover {
     <option value="new_ch3">Chapter 3</option>
     <option value="new_ch4">Chapter 4</option>
     <option value="new_ch5">Chapter 5</option>
+    <option value="cpp_all">C++ Programming (All Chapters PDF)</option>
+<option value="quiz_db">Quiz: Database Systems (100 MCQs)</option>
+<option value="quiz_oop">Quiz: Java OOP (100 MCQs)</option>
+<option value="quiz_cpp">Quiz: C++ Programming (100 MCQs)</option>
+
 </optgroup>
     </select>
  </select>
@@ -388,16 +393,23 @@ javaException: { type: "file", id: "1WdS06WyDLN1_2T8ltEE2nuLw3FHnBxfq" },
     new_ch3: { type: "file", id: "1REgSVH0upX1XkaobpByjgw2jLWU0V9q1" },
     new_ch4: { type: "file", id: "1IOy0ruOC99uORDF0VXWKqlVUH2djUv7P" },
     new_ch5: { type: "file", id: "1DP6PuLCkgECn4372qs7ka89AHvg_0Odz" },
+  cpp_all: { type: "file", id: "1mxMzYfWVDtGkNpW5_e2rxommhfT0l6TK" },
+quiz_db: { type: "local", url: "../Database_Systems_100_ExitExam_fasikaw.html" },
+quiz_oop: { type: "local", url: "../Java_OOP_100_ExitExam_fasikaw.html" },
+quiz_cpp: { type: "local", url: "../CPP_Programming_100_ExitExam_fasikaw.html" },
 };
   const item = bookMap[subject];
   if (item) {
     let url = "";
-    if (item.type === "slides") {
+      if (item.type === "slides") {
       url = ["https:", "", "docs." + "google." + "com", "presentation", "d", item.id, "preview"].join("/");
+    } else if (item.type === "local") {
+      url = item.url;
     } else {
       url = ["https:", "", "drive." + "google." + "com", "file", "d", item.id, "preview"].join("/");
     }
     document.getElementById("bookViewer").src = url;
+
   }
 }
 
